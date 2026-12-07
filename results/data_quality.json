@@ -1,0 +1,10 @@
+{
+  "source_rows": 701,
+  "gasoline_rows": 685,
+  "columns": 15,
+  "missing_values": 0,
+  "complete_duplicates": 0,
+  "make_model_groups": 599,
+  "distinct_predictor_patterns": 274,
+  "source_sha256": "46088cd4853987ef7a684f0b0af86e93e83dfaa378607a4750958c996248639c"
+}

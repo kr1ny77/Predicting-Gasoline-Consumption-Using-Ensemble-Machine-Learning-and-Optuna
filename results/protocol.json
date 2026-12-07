@@ -1,0 +1,320 @@
+{
+  "source_sha256": "46088cd4853987ef7a684f0b0af86e93e83dfaa378607a4750958c996248639c",
+  "features": [
+    "Engine size (L)",
+    "Cylinders",
+    "Transmission",
+    "Vehicle class",
+    "Fuel type"
+  ],
+  "target": "Combined (L/100 km)",
+  "group_definition": "exact Make+Model; integer IDs in source order",
+  "holdout_seed": 42,
+  "cv_seed": 43,
+  "model_seed": 44,
+  "folds": 5,
+  "sampler_seeds": [
+    11,
+    22,
+    33
+  ],
+  "trials_per_study": 25,
+  "startup_trials": 10,
+  "partition_seeds": [
+    101,
+    102,
+    103
+  ],
+  "training_seeds": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210
+  ],
+  "primary_metric": "equal-weight mean-fold MAE",
+  "test_ids": [
+    3,
+    7,
+    11,
+    12,
+    25,
+    30,
+    31,
+    40,
+    56,
+    61,
+    64,
+    72,
+    74,
+    75,
+    78,
+    79,
+    80,
+    81,
+    83,
+    84,
+    85,
+    88,
+    92,
+    103,
+    106,
+    112,
+    113,
+    125,
+    146,
+    149,
+    151,
+    154,
+    173,
+    186,
+    195,
+    197,
+    213,
+    214,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    228,
+    229,
+    237,
+    238,
+    239,
+    243,
+    244,
+    250,
+    261,
+    263,
+    264,
+    265,
+    269,
+    270,
+    273,
+    283,
+    296,
+    302,
+    303,
+    306,
+    315,
+    319,
+    329,
+    331,
+    340,
+    347,
+    352,
+    353,
+    357,
+    358,
+    359,
+    361,
+    378,
+    382,
+    390,
+    394,
+    407,
+    413,
+    418,
+    427,
+    435,
+    440,
+    443,
+    447,
+    448,
+    449,
+    450,
+    453,
+    478,
+    491,
+    493,
+    498,
+    502,
+    505,
+    508,
+    511,
+    513,
+    516,
+    518,
+    520,
+    533,
+    544,
+    546,
+    553,
+    554,
+    561,
+    562,
+    582,
+    586,
+    598,
+    607,
+    631,
+    632,
+    633,
+    634,
+    635,
+    642,
+    644,
+    655,
+    656,
+    659,
+    665,
+    670,
+    672,
+    675,
+    684,
+    687,
+    688,
+    689,
+    690,
+    692,
+    696,
+    697,
+    699
+  ],
+  "fixed_settings": {
+    "tree": {
+      "max_depth": 3,
+      "random_state": 44
+    },
+    "rf": {
+      "n_estimators": 100,
+      "random_state": 44,
+      "n_jobs": 1,
+      "bootstrap": true
+    },
+    "et": {
+      "n_estimators": 100,
+      "random_state": 44,
+      "n_jobs": 1,
+      "bootstrap": false
+    },
+    "gb": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "random_state": 44,
+      "n_iter_no_change": null
+    }
+  },
+  "search_spaces": {
+    "rf": {
+      "n_estimators": {
+        "type": "int",
+        "low": 50,
+        "high": 150,
+        "step": 50
+      },
+      "max_depth": {
+        "type": "categorical",
+        "choices": [
+          3,
+          5,
+          8,
+          null
+        ]
+      },
+      "min_samples_leaf": {
+        "type": "int",
+        "low": 1,
+        "high": 8,
+        "log": true
+      },
+      "max_features": {
+        "type": "float",
+        "low": 0.5,
+        "high": 1.0
+      },
+      "max_samples": {
+        "type": "float",
+        "low": 0.7,
+        "high": 1.0,
+        "condition": "bootstrap"
+      }
+    },
+    "et": {
+      "n_estimators": {
+        "type": "int",
+        "low": 50,
+        "high": 150,
+        "step": 50
+      },
+      "max_depth": {
+        "type": "categorical",
+        "choices": [
+          3,
+          5,
+          8,
+          null
+        ]
+      },
+      "min_samples_leaf": {
+        "type": "int",
+        "low": 1,
+        "high": 8,
+        "log": true
+      },
+      "max_features": {
+        "type": "float",
+        "low": 0.5,
+        "high": 1.0
+      },
+      "bootstrap": {
+        "type": "categorical",
+        "choices": [
+          false,
+          true
+        ]
+      },
+      "max_samples": {
+        "type": "float",
+        "low": 0.7,
+        "high": 1.0,
+        "condition": "bootstrap"
+      }
+    },
+    "gb": {
+      "n_estimators": {
+        "type": "int",
+        "low": 50,
+        "high": 150,
+        "step": 50
+      },
+      "learning_rate": {
+        "type": "float",
+        "low": 0.03,
+        "high": 0.2,
+        "log": true
+      },
+      "max_depth": {
+        "type": "int",
+        "low": 1,
+        "high": 3
+      },
+      "min_samples_leaf": {
+        "type": "int",
+        "low": 2,
+        "high": 12,
+        "log": true
+      },
+      "subsample": {
+        "type": "float",
+        "low": 0.7,
+        "high": 1.0
+      }
+    }
+  },
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "optuna": "4.9.0"
+  },
+  "signature": "c253a3731e3c27b19ad83a1556cc84202461c1ba9b0af3feff71c770e293a356"
+}

@@ -1,0 +1,32 @@
+{
+  "candidate": {
+    "id": "tuned_et_11",
+    "family": "et",
+    "params": {
+      "n_estimators": 100,
+      "random_state": 44,
+      "n_jobs": 1,
+      "bootstrap": false,
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "max_features": 0.5547404962371716,
+      "max_samples": null
+    }
+  },
+  "model_seed": 44,
+  "features": [
+    "Engine size (L)",
+    "Cylinders",
+    "Transmission",
+    "Vehicle class",
+    "Fuel type"
+  ],
+  "target": "Combined (L/100 km)",
+  "protocol_signature": "c253a3731e3c27b19ad83a1556cc84202461c1ba9b0af3feff71c770e293a356",
+  "selection": "minimum mean repeated-development MAE; ties fewer trees then candidate ID",
+  "selection_MAE": 0.8728391856284152,
+  "selection_SD": 0.01722404155460663,
+  "fit_seconds": 0.20587605533364695,
+  "training_seed_MAE_mean": 0.9068765847180998,
+  "training_seed_MAE_SD": 0.00328257119595455
+}

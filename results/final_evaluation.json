@@ -1,0 +1,15 @@
+{
+  "metrics": {
+    "MAE": 0.8466521394064874,
+    "RMSE": 1.2591999076606508,
+    "R2": 0.7911321284145427
+  },
+  "test_rows": 138,
+  "training_rows": 547,
+  "test_groups": 120,
+  "full_development_fits": 1,
+  "test_prediction_calls": 1,
+  "fit_seconds": 0.047319457997218706,
+  "spec_sha256": "c0be19427795df5995eda60f2ff469faf2ec416ec8deb1197b62e26b4d9bedfa",
+  "predictions_sha256": "cc63682ab09bc0134b6066529dbb7843f45aeb6e28ab39dc9804094c2a1ca25b"
+}

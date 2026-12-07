@@ -1,0 +1,755 @@
+{
+  "signature": "c253a3731e3c27b19ad83a1556cc84202461c1ba9b0af3feff71c770e293a356",
+  "result": [
+    {
+      "fold": 0,
+      "feature": "Engine size (L)",
+      "repeat": 0,
+      "delta_MAE": 0.501571313603322
+    },
+    {
+      "fold": 0,
+      "feature": "Engine size (L)",
+      "repeat": 1,
+      "delta_MAE": 0.41726339563862824
+    },
+    {
+      "fold": 0,
+      "feature": "Engine size (L)",
+      "repeat": 2,
+      "delta_MAE": 0.46278517653167306
+    },
+    {
+      "fold": 0,
+      "feature": "Engine size (L)",
+      "repeat": 3,
+      "delta_MAE": 0.6006076583592936
+    },
+    {
+      "fold": 0,
+      "feature": "Engine size (L)",
+      "repeat": 4,
+      "delta_MAE": 0.43036311007268835
+    },
+    {
+      "fold": 0,
+      "feature": "Cylinders",
+      "repeat": 0,
+      "delta_MAE": 0.4925011682242988
+    },
+    {
+      "fold": 0,
+      "feature": "Cylinders",
+      "repeat": 1,
+      "delta_MAE": 0.32845877466251383
+    },
+    {
+      "fold": 0,
+      "feature": "Cylinders",
+      "repeat": 2,
+      "delta_MAE": 0.5161962876427832
+    },
+    {
+      "fold": 0,
+      "feature": "Cylinders",
+      "repeat": 3,
+      "delta_MAE": 0.494057476635515
+    },
+    {
+      "fold": 0,
+      "feature": "Cylinders",
+      "repeat": 4,
+      "delta_MAE": 0.3689319833852549
+    },
+    {
+      "fold": 0,
+      "feature": "Transmission",
+      "repeat": 0,
+      "delta_MAE": 0.37477616822429805
+    },
+    {
+      "fold": 0,
+      "feature": "Transmission",
+      "repeat": 1,
+      "delta_MAE": 0.4951031931464158
+    },
+    {
+      "fold": 0,
+      "feature": "Transmission",
+      "repeat": 2,
+      "delta_MAE": 0.3885466251298022
+    },
+    {
+      "fold": 0,
+      "feature": "Transmission",
+      "repeat": 3,
+      "delta_MAE": 0.35332414330217987
+    },
+    {
+      "fold": 0,
+      "feature": "Transmission",
+      "repeat": 4,
+      "delta_MAE": 0.37056503115264783
+    },
+    {
+      "fold": 0,
+      "feature": "Vehicle class",
+      "repeat": 0,
+      "delta_MAE": 0.2252015316718583
+    },
+    {
+      "fold": 0,
+      "feature": "Vehicle class",
+      "repeat": 1,
+      "delta_MAE": 0.18934267912772507
+    },
+    {
+      "fold": 0,
+      "feature": "Vehicle class",
+      "repeat": 2,
+      "delta_MAE": 0.18147253374870154
+    },
+    {
+      "fold": 0,
+      "feature": "Vehicle class",
+      "repeat": 3,
+      "delta_MAE": 0.29053982346832874
+    },
+    {
+      "fold": 0,
+      "feature": "Vehicle class",
+      "repeat": 4,
+      "delta_MAE": 0.09054008307372818
+    },
+    {
+      "fold": 0,
+      "feature": "Fuel type",
+      "repeat": 0,
+      "delta_MAE": 0.1836634735202496
+    },
+    {
+      "fold": 0,
+      "feature": "Fuel type",
+      "repeat": 1,
+      "delta_MAE": 0.18513829179646946
+    },
+    {
+      "fold": 0,
+      "feature": "Fuel type",
+      "repeat": 2,
+      "delta_MAE": 0.16570604880581707
+    },
+    {
+      "fold": 0,
+      "feature": "Fuel type",
+      "repeat": 3,
+      "delta_MAE": 0.11615415368639659
+    },
+    {
+      "fold": 0,
+      "feature": "Fuel type",
+      "repeat": 4,
+      "delta_MAE": 0.14516793873312528
+    },
+    {
+      "fold": 1,
+      "feature": "Engine size (L)",
+      "repeat": 0,
+      "delta_MAE": 0.5412763532763538
+    },
+    {
+      "fold": 1,
+      "feature": "Engine size (L)",
+      "repeat": 1,
+      "delta_MAE": 0.5402668498168519
+    },
+    {
+      "fold": 1,
+      "feature": "Engine size (L)",
+      "repeat": 2,
+      "delta_MAE": 0.5656296092796103
+    },
+    {
+      "fold": 1,
+      "feature": "Engine size (L)",
+      "repeat": 3,
+      "delta_MAE": 0.5901413512413531
+    },
+    {
+      "fold": 1,
+      "feature": "Engine size (L)",
+      "repeat": 4,
+      "delta_MAE": 0.5245062474562496
+    },
+    {
+      "fold": 1,
+      "feature": "Cylinders",
+      "repeat": 0,
+      "delta_MAE": 0.5082289173789152
+    },
+    {
+      "fold": 1,
+      "feature": "Cylinders",
+      "repeat": 1,
+      "delta_MAE": 0.5468433862433841
+    },
+    {
+      "fold": 1,
+      "feature": "Cylinders",
+      "repeat": 2,
+      "delta_MAE": 0.6007485958485941
+    },
+    {
+      "fold": 1,
+      "feature": "Cylinders",
+      "repeat": 3,
+      "delta_MAE": 0.6169689865689849
+    },
+    {
+      "fold": 1,
+      "feature": "Cylinders",
+      "repeat": 4,
+      "delta_MAE": 0.5749152625152605
+    },
+    {
+      "fold": 1,
+      "feature": "Transmission",
+      "repeat": 0,
+      "delta_MAE": 0.7173614977614962
+    },
+    {
+      "fold": 1,
+      "feature": "Transmission",
+      "repeat": 1,
+      "delta_MAE": 0.7056338420838406
+    },
+    {
+      "fold": 1,
+      "feature": "Transmission",
+      "repeat": 2,
+      "delta_MAE": 0.857446906796905
+    },
+    {
+      "fold": 1,
+      "feature": "Transmission",
+      "repeat": 3,
+      "delta_MAE": 0.6873062271062256
+    },
+    {
+      "fold": 1,
+      "feature": "Transmission",
+      "repeat": 4,
+      "delta_MAE": 0.5446782865282858
+    },
+    {
+      "fold": 1,
+      "feature": "Vehicle class",
+      "repeat": 0,
+      "delta_MAE": 0.45482728937728845
+    },
+    {
+      "fold": 1,
+      "feature": "Vehicle class",
+      "repeat": 1,
+      "delta_MAE": 0.3010379324379311
+    },
+    {
+      "fold": 1,
+      "feature": "Vehicle class",
+      "repeat": 2,
+      "delta_MAE": 0.5157063899063896
+    },
+    {
+      "fold": 1,
+      "feature": "Vehicle class",
+      "repeat": 3,
+      "delta_MAE": 0.3191956857956828
+    },
+    {
+      "fold": 1,
+      "feature": "Vehicle class",
+      "repeat": 4,
+      "delta_MAE": 0.4370867114367105
+    },
+    {
+      "fold": 1,
+      "feature": "Fuel type",
+      "repeat": 0,
+      "delta_MAE": 0.13606345136345033
+    },
+    {
+      "fold": 1,
+      "feature": "Fuel type",
+      "repeat": 1,
+      "delta_MAE": 0.16630638990638857
+    },
+    {
+      "fold": 1,
+      "feature": "Fuel type",
+      "repeat": 2,
+      "delta_MAE": 0.266960073260073
+    },
+    {
+      "fold": 1,
+      "feature": "Fuel type",
+      "repeat": 3,
+      "delta_MAE": 0.23096473341473223
+    },
+    {
+      "fold": 1,
+      "feature": "Fuel type",
+      "repeat": 4,
+      "delta_MAE": 0.17355280830280784
+    },
+    {
+      "fold": 2,
+      "feature": "Engine size (L)",
+      "repeat": 0,
+      "delta_MAE": 0.5463020337301595
+    },
+    {
+      "fold": 2,
+      "feature": "Engine size (L)",
+      "repeat": 1,
+      "delta_MAE": 0.5338924213435369
+    },
+    {
+      "fold": 2,
+      "feature": "Engine size (L)",
+      "repeat": 2,
+      "delta_MAE": 0.42095762471655374
+    },
+    {
+      "fold": 2,
+      "feature": "Engine size (L)",
+      "repeat": 3,
+      "delta_MAE": 0.49531295351473925
+    },
+    {
+      "fold": 2,
+      "feature": "Engine size (L)",
+      "repeat": 4,
+      "delta_MAE": 0.39772641723355984
+    },
+    {
+      "fold": 2,
+      "feature": "Cylinders",
+      "repeat": 0,
+      "delta_MAE": 0.40206724418934414
+    },
+    {
+      "fold": 2,
+      "feature": "Cylinders",
+      "repeat": 1,
+      "delta_MAE": 0.4542162450396826
+    },
+    {
+      "fold": 2,
+      "feature": "Cylinders",
+      "repeat": 2,
+      "delta_MAE": 0.3713709431689346
+    },
+    {
+      "fold": 2,
+      "feature": "Cylinders",
+      "repeat": 3,
+      "delta_MAE": 0.40326105087868613
+    },
+    {
+      "fold": 2,
+      "feature": "Cylinders",
+      "repeat": 4,
+      "delta_MAE": 0.4635253578514741
+    },
+    {
+      "fold": 2,
+      "feature": "Transmission",
+      "repeat": 0,
+      "delta_MAE": 0.5740784828514737
+    },
+    {
+      "fold": 2,
+      "feature": "Transmission",
+      "repeat": 1,
+      "delta_MAE": 0.46463774801587265
+    },
+    {
+      "fold": 2,
+      "feature": "Transmission",
+      "repeat": 2,
+      "delta_MAE": 0.5896465419501139
+    },
+    {
+      "fold": 2,
+      "feature": "Transmission",
+      "repeat": 3,
+      "delta_MAE": 0.47369790249433097
+    },
+    {
+      "fold": 2,
+      "feature": "Transmission",
+      "repeat": 4,
+      "delta_MAE": 0.5157543650793629
+    },
+    {
+      "fold": 2,
+      "feature": "Vehicle class",
+      "repeat": 0,
+      "delta_MAE": 0.3067437464569164
+    },
+    {
+      "fold": 2,
+      "feature": "Vehicle class",
+      "repeat": 1,
+      "delta_MAE": 0.24188145904194946
+    },
+    {
+      "fold": 2,
+      "feature": "Vehicle class",
+      "repeat": 2,
+      "delta_MAE": 0.38832485827664354
+    },
+    {
+      "fold": 2,
+      "feature": "Vehicle class",
+      "repeat": 3,
+      "delta_MAE": 0.3006567672902486
+    },
+    {
+      "fold": 2,
+      "feature": "Vehicle class",
+      "repeat": 4,
+      "delta_MAE": 0.2925025155895685
+    },
+    {
+      "fold": 2,
+      "feature": "Fuel type",
+      "repeat": 0,
+      "delta_MAE": 0.218875329506803
+    },
+    {
+      "fold": 2,
+      "feature": "Fuel type",
+      "repeat": 1,
+      "delta_MAE": 0.20331838860544293
+    },
+    {
+      "fold": 2,
+      "feature": "Fuel type",
+      "repeat": 2,
+      "delta_MAE": 0.23210221442743884
+    },
+    {
+      "fold": 2,
+      "feature": "Fuel type",
+      "repeat": 3,
+      "delta_MAE": 0.19905776643991036
+    },
+    {
+      "fold": 2,
+      "feature": "Fuel type",
+      "repeat": 4,
+      "delta_MAE": 0.2569377834467138
+    },
+    {
+      "fold": 3,
+      "feature": "Engine size (L)",
+      "repeat": 0,
+      "delta_MAE": 0.6109167779261235
+    },
+    {
+      "fold": 3,
+      "feature": "Engine size (L)",
+      "repeat": 1,
+      "delta_MAE": 0.8222071354398468
+    },
+    {
+      "fold": 3,
+      "feature": "Engine size (L)",
+      "repeat": 2,
+      "delta_MAE": 0.7097838080403509
+    },
+    {
+      "fold": 3,
+      "feature": "Engine size (L)",
+      "repeat": 3,
+      "delta_MAE": 0.6560607624981472
+    },
+    {
+      "fold": 3,
+      "feature": "Engine size (L)",
+      "repeat": 4,
+      "delta_MAE": 0.760984979973298
+    },
+    {
+      "fold": 3,
+      "feature": "Cylinders",
+      "repeat": 0,
+      "delta_MAE": 0.5878230603767984
+    },
+    {
+      "fold": 3,
+      "feature": "Cylinders",
+      "repeat": 1,
+      "delta_MAE": 0.7507705978341488
+    },
+    {
+      "fold": 3,
+      "feature": "Cylinders",
+      "repeat": 2,
+      "delta_MAE": 0.6473247292686533
+    },
+    {
+      "fold": 3,
+      "feature": "Cylinders",
+      "repeat": 3,
+      "delta_MAE": 0.5742785120901934
+    },
+    {
+      "fold": 3,
+      "feature": "Cylinders",
+      "repeat": 4,
+      "delta_MAE": 0.7974849280522163
+    },
+    {
+      "fold": 3,
+      "feature": "Transmission",
+      "repeat": 0,
+      "delta_MAE": 0.48031315828511967
+    },
+    {
+      "fold": 3,
+      "feature": "Transmission",
+      "repeat": 1,
+      "delta_MAE": 0.5321653760569631
+    },
+    {
+      "fold": 3,
+      "feature": "Transmission",
+      "repeat": 2,
+      "delta_MAE": 0.45829520100875154
+    },
+    {
+      "fold": 3,
+      "feature": "Transmission",
+      "repeat": 3,
+      "delta_MAE": 0.488121584334668
+    },
+    {
+      "fold": 3,
+      "feature": "Transmission",
+      "repeat": 4,
+      "delta_MAE": 0.5022476858032923
+    },
+    {
+      "fold": 3,
+      "feature": "Vehicle class",
+      "repeat": 0,
+      "delta_MAE": 0.3497124165554062
+    },
+    {
+      "fold": 3,
+      "feature": "Vehicle class",
+      "repeat": 1,
+      "delta_MAE": 0.45172155466547914
+    },
+    {
+      "fold": 3,
+      "feature": "Vehicle class",
+      "repeat": 2,
+      "delta_MAE": 0.20880692033822745
+    },
+    {
+      "fold": 3,
+      "feature": "Vehicle class",
+      "repeat": 3,
+      "delta_MAE": 0.256795097166592
+    },
+    {
+      "fold": 3,
+      "feature": "Vehicle class",
+      "repeat": 4,
+      "delta_MAE": 0.3354120901943318
+    },
+    {
+      "fold": 3,
+      "feature": "Fuel type",
+      "repeat": 0,
+      "delta_MAE": 0.21020949414033496
+    },
+    {
+      "fold": 3,
+      "feature": "Fuel type",
+      "repeat": 1,
+      "delta_MAE": 0.15019835336003506
+    },
+    {
+      "fold": 3,
+      "feature": "Fuel type",
+      "repeat": 2,
+      "delta_MAE": 0.2108849280522178
+    },
+    {
+      "fold": 3,
+      "feature": "Fuel type",
+      "repeat": 3,
+      "delta_MAE": 0.26961145230677963
+    },
+    {
+      "fold": 3,
+      "feature": "Fuel type",
+      "repeat": 4,
+      "delta_MAE": 0.22410468773179026
+    },
+    {
+      "fold": 4,
+      "feature": "Engine size (L)",
+      "repeat": 0,
+      "delta_MAE": 0.28492852217227316
+    },
+    {
+      "fold": 4,
+      "feature": "Engine size (L)",
+      "repeat": 1,
+      "delta_MAE": 0.36070583652458665
+    },
+    {
+      "fold": 4,
+      "feature": "Engine size (L)",
+      "repeat": 2,
+      "delta_MAE": 0.4589957056832069
+    },
+    {
+      "fold": 4,
+      "feature": "Engine size (L)",
+      "repeat": 3,
+      "delta_MAE": 0.4288628413253429
+    },
+    {
+      "fold": 4,
+      "feature": "Engine size (L)",
+      "repeat": 4,
+      "delta_MAE": 0.23184212592962672
+    },
+    {
+      "fold": 4,
+      "feature": "Cylinders",
+      "repeat": 0,
+      "delta_MAE": 0.3634999777999791
+    },
+    {
+      "fold": 4,
+      "feature": "Cylinders",
+      "repeat": 1,
+      "delta_MAE": 0.48741293428793375
+    },
+    {
+      "fold": 4,
+      "feature": "Cylinders",
+      "repeat": 2,
+      "delta_MAE": 0.6858133755133754
+    },
+    {
+      "fold": 4,
+      "feature": "Cylinders",
+      "repeat": 3,
+      "delta_MAE": 0.5138230096292599
+    },
+    {
+      "fold": 4,
+      "feature": "Cylinders",
+      "repeat": 4,
+      "delta_MAE": 0.39453732309357215
+    },
+    {
+      "fold": 4,
+      "feature": "Transmission",
+      "repeat": 0,
+      "delta_MAE": 0.5160824751637262
+    },
+    {
+      "fold": 4,
+      "feature": "Transmission",
+      "repeat": 1,
+      "delta_MAE": 0.5562672896547899
+    },
+    {
+      "fold": 4,
+      "feature": "Transmission",
+      "repeat": 2,
+      "delta_MAE": 0.6812637987013007
+    },
+    {
+      "fold": 4,
+      "feature": "Transmission",
+      "repeat": 3,
+      "delta_MAE": 0.6149174519924522
+    },
+    {
+      "fold": 4,
+      "feature": "Transmission",
+      "repeat": 4,
+      "delta_MAE": 0.5974995539183069
+    },
+    {
+      "fold": 4,
+      "feature": "Vehicle class",
+      "repeat": 0,
+      "delta_MAE": -0.06106505230880166
+    },
+    {
+      "fold": 4,
+      "feature": "Vehicle class",
+      "repeat": 1,
+      "delta_MAE": 0.157285266816518
+    },
+    {
+      "fold": 4,
+      "feature": "Vehicle class",
+      "repeat": 2,
+      "delta_MAE": 0.17104868950494
+    },
+    {
+      "fold": 4,
+      "feature": "Vehicle class",
+      "repeat": 3,
+      "delta_MAE": 0.18147222569097698
+    },
+    {
+      "fold": 4,
+      "feature": "Vehicle class",
+      "repeat": 4,
+      "delta_MAE": 0.1685665445665464
+    },
+    {
+      "fold": 4,
+      "feature": "Fuel type",
+      "repeat": 0,
+      "delta_MAE": 0.07276155858030908
+    },
+    {
+      "fold": 4,
+      "feature": "Fuel type",
+      "repeat": 1,
+      "delta_MAE": 0.168643442668443
+    },
+    {
+      "fold": 4,
+      "feature": "Fuel type",
+      "repeat": 2,
+      "delta_MAE": 0.23523018717393696
+    },
+    {
+      "fold": 4,
+      "feature": "Fuel type",
+      "repeat": 3,
+      "delta_MAE": 0.2685945936008417
+    },
+    {
+      "fold": 4,
+      "feature": "Fuel type",
+      "repeat": 4,
+      "delta_MAE": 0.1953974546287044
+    }
+  ]
+}
